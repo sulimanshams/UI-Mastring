@@ -18,8 +18,8 @@ export default UserAavtar;
 
 const styles = StyleSheet.create({
         avatar: {
-            height:s(64),
-            width:s(64),
-            borderRadius:s(32),
+            height:s(36),
+            width:s(36),
+            borderRadius:s(18),
         }
 })
