@@ -6,6 +6,9 @@ import { vs, s } from "react-native-size-matters";
 import SendButton from "../components/SendButton";
 import SocialCircle from "../components/SocailCircle";
 import SocialSection from "../components/SocailSection";
+import FontAwesome from '@expo/vector-icons/FontAwesome';
+import AntDesign from '@expo/vector-icons/AntDesign';
+import FontAwesome6 from '@expo/vector-icons/FontAwesome6';
 
 const ContactUsScreen = () => {
   return (
@@ -19,11 +22,11 @@ const ContactUsScreen = () => {
 
       <View style={styles.socialSection}>
         <Text style={styles.socialTitile}>Social Media Platforms</Text>
-        <SocialSection />
-        <SocialSection />
-        <SocialSection />
-        <SocialSection />
-        <SocialSection />
+        <SocialSection icon={<FontAwesome name="whatsapp" size={24} color="#178AD9" />} title="whatsApp" />
+        <SocialSection icon={<AntDesign name="x" size={24} color="#178AD9" />} title="X" />
+        <SocialSection icon={<FontAwesome6 name="instagram" size={24} color="#178AD9" />} title= "Instagarm"/>
+        <SocialSection icon={<FontAwesome6 name="snapchat" size={24} color="#178AD9" />} title = "Snap Chat"/>
+        <SocialSection icon={<FontAwesome6 name="tiktok" size={24} color="#178AD9" />}  title= "Tik Tok"/>
       </View>
     </View>
   );
