@@ -1,12 +1,11 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
-import IntroScreen from './screens/IntroScreen';
-import ContactUsScreen from './screens/ContactUsScreen';
+import { StyleSheet } from 'react-native';
+import MeditationScreen from './screens/MeditationScreen';
 
 export default function App() {
   return (
       // <IntroScreen />
-      <ContactUsScreen />
+      // <ContactUsScreen />
+      <MeditationScreen />
   );
 }
 
