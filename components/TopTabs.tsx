@@ -15,6 +15,7 @@ const TopTabs = () => {
     <View style={styles.container}>
       {tabsArray.map((tabName) => (
         <TouchableOpacity
+          key={tabName}
           style={[
             styles.tabButtons,
             activeTab === tabName && { backgroundColor: ACTIVE_BG },
