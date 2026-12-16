@@ -1,7 +1,11 @@
-import { StyleSheet, ImageBackground, View, Text } from "react-native";
+import { StyleSheet, ImageBackground, View, Text , Dimensions} from "react-native";
 import React from "react";
 import { s, vs } from "react-native-size-matters";
 import { VideoIcon } from "../assets/sendIcon";
+
+
+const PhoneWidth = Dimensions.get("window").width
+const cardWidth = (PhoneWidth - s(16) * 3) /2
 
 const MeditationCard = () => {
   return (
@@ -31,8 +35,8 @@ export default MeditationCard;
 
 const styles = StyleSheet.create({
   imageContainer: {
-    height: vs(161),
-    width: s(166),
+    height: vs(140),
+    width: cardWidth,
     borderRadius: s(12),
     overflow: "hidden",
   },
