@@ -1,8 +1,9 @@
-import { View, Text, StyleSheet, Image } from "react-native";
+import { View, Text, StyleSheet, Image, FlatList } from "react-native";
 import { vs, s } from "react-native-size-matters";
 import React from "react";
 import TopTabs from "../components/TopTabs";
 import MeditationCard from "../components/MeditationCards";
+import { dummyData } from "../data/13. data";
 
 const MeditationScreen = () => {
   return (
@@ -32,7 +33,18 @@ const MeditationScreen = () => {
         Places for meditations
       </Text>
       <TopTabs />
-      <MeditationCard />
+
+      <FlatList
+        data={dummyData}
+        keyExtractor={(item) => item.id}
+        renderItem={(item) => <MeditationCard />}
+        showsVerticalScrollIndicator={false}
+        numColumns={2}
+        columnWrapperStyle ={{
+          marginBottom:vs(16),
+          justifyContent:"space-between"
+        }}
+      />
     </View>
   );
 };
