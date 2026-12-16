@@ -1,6 +1,7 @@
 import { View, Text, StyleSheet, Image } from "react-native";
 import { vs, s } from "react-native-size-matters";
 import React from "react";
+import TopTabs from "../components/TopTabs";
 
 const MeditationScreen = () => {
   return (
@@ -29,6 +30,7 @@ const MeditationScreen = () => {
       >
         Places for meditations
       </Text>
+      <TopTabs />
     </View>
   );
 };
