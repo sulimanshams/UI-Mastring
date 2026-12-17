@@ -7,11 +7,17 @@ import { VideoIcon } from "../assets/sendIcon";
 const PhoneWidth = Dimensions.get("window").width
 const cardWidth = (PhoneWidth - s(16) * 3) /2
 
-const MeditationCard = () => {
+interface MeditationCardProps {
+  imageURL:string,
+  title:string,
+  date:string,
+}
+
+const MeditationCard : React.FC<MeditationCardProps> = ({imageURL , title , date}) => {
   return (
     <ImageBackground
       source={{
-        uri: "https://static.vecteezy.com/system/resources/previews/029/354/655/large_2x/ai-generative-of-a-man-practicing-mindfulness-and-meditation-in-a-peaceful-natural-environment-sony-a7s-realistic-image-ultra-hd-high-design-very-detailed-free-photo.jpg",
+        uri: imageURL,
       }}
       style={styles.imageContainer}
       imageStyle={styles.image}

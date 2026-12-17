@@ -31,7 +31,19 @@ export const dummyData = [
     },
     {
       id: '6',
-      image: 'https://images.unsplash.com/photo-1465101178521-c1a9136a3b99?auto=format&fit=crop&w=400&q=80',
+      image: 'https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=400&q=80',
+      title: 'Meditations',
+      date: '31st Jan - 09:00 am',
+    },
+    {
+      id: '3',
+      image: 'https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=400&q=80',
+      title: 'Meditations',
+      date: '31st Jan - 09:00 am',
+    },
+    {
+      id: '4',
+      image: 'https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80',
       title: 'Meditations',
       date: '31st Jan - 09:00 am',
     },
