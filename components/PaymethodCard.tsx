@@ -1,17 +1,25 @@
 import { View, Text , StyleSheet , Image} from 'react-native';
-import React from 'react';
+import React, { ReactNode } from 'react';
 import BackButton from '../components/BackButton';
 import { vs, s } from "react-native-size-matters";
-import { CashIcon } from '../assets/sendIcon';
+import { CashIcon, CheckMark } from '../assets/sendIcon';
 
 
-const PaymentCard = () => {
+interface PaymentCardProps {
+  isSelected?: boolean,
+  icon:ReactNode,
+  title:string
+}
+
+const PaymentCard : React.FC<PaymentCardProps> = ({isSelected  = false , title , icon}) => {
     return (
         <View style={{width:s(85)}}>
-            <View style={styles.card}>
-              <CashIcon />
+          {isSelected && <View style={styles.checkMarkContainer}><CheckMark /></View>}
+            <View style={[styles.card , isSelected && styles.selectedCard]}>
+              {/* <CashIcon /> */}
+              {icon}
             </View>
-           <Text style={styles.lable}>Cash</Text>
+           <Text style={styles.lable}>{title}</Text>
         </View>
     )
 }
@@ -32,5 +40,26 @@ const styles = StyleSheet.create({
      color:"#464E57",
      textAlign:"center",
      marginTop:s(4)
+   } ,
+   selectedCard:{
+    backgroundColor:"#fff",
+    borderWidth:s(2),
+    borderColor:"#FF7622",
+     borderRadius:s(10),
+
+   },
+   checkMarkContainer:{
+    height:s(24),
+    width:s(24),
+    borderRadius:s(12),
+    borderWidth:s(2),
+    borderColor:"#fff",
+    backgroundColor:"#FF7622",
+    position:"absolute",
+    zIndex:1,
+    top:s(-10),
+    right:s(-10),
+    justifyContent:"center",
+    alignItems:"center"
    }
 })
