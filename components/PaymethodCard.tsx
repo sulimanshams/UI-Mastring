@@ -1,4 +1,4 @@
-import { View, Text , StyleSheet , Image} from 'react-native';
+import { View, Text , StyleSheet , Image, TouchableOpacity} from 'react-native';
 import React, { ReactNode } from 'react';
 import BackButton from '../components/BackButton';
 import { vs, s } from "react-native-size-matters";
@@ -8,19 +8,20 @@ import { CashIcon, CheckMark } from '../assets/sendIcon';
 interface PaymentCardProps {
   isSelected?: boolean,
   icon:ReactNode,
-  title:string
+  title:string,
+  onPress: () => void
 }
 
-const PaymentCard : React.FC<PaymentCardProps> = ({isSelected  = false , title , icon}) => {
+const PaymentCard : React.FC<PaymentCardProps> = ({isSelected  = false , title , icon , onPress}) => {
     return (
-        <View style={{width:s(85)}}>
+        <TouchableOpacity onPress={onPress} style={{width:s(85)}}>
           {isSelected && <View style={styles.checkMarkContainer}><CheckMark /></View>}
             <View style={[styles.card , isSelected && styles.selectedCard]}>
               {/* <CashIcon /> */}
               {icon}
             </View>
            <Text style={styles.lable}>{title}</Text>
-        </View>
+        </TouchableOpacity>
     )
 }
 

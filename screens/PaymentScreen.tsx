@@ -3,12 +3,13 @@ import React from 'react';
 import BackButton from '../components/BackButton';
 import { vs, s } from "react-native-size-matters";
 import PaymentCard from '../components/PaymethodCard';
+import PaymentMethodsList from '../components/PaymentMethodList';
 
 
 const PaymentScreen = () => {
     return (
         <View style={{flex:1 , paddingTop: vs(50) ,  paddingHorizontal:s(24)}}>
-           <View style={{flexDirection: "row" , alignItems:"center", marginBottom : vs(37)}}>
+           <View style={{flexDirection: "row" , alignItems:"center", marginBottom : vs(37) , paddingHorizontal:s(16)}}>
              <BackButton />
              <Text style={{
                 fontSize:s(17),
@@ -19,8 +20,7 @@ const PaymentScreen = () => {
              </Text>
            </View>
            <View style={styles.PaymentBar}>
-             <PaymentCard isSelected={true} title='cash' />
-             <PaymentCard  isSelected={false} title='Visa'/>
+              <PaymentMethodsList />
            </View>
         </View>
     )
