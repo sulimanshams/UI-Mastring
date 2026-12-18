@@ -2,6 +2,7 @@ import { View, Text , StyleSheet , Image} from 'react-native';
 import React from 'react';
 import BackButton from '../components/BackButton';
 import { vs, s } from "react-native-size-matters";
+import PaymentCard from '../components/PaymethodCard';
 
 
 const PaymentScreen = () => {
@@ -17,6 +18,7 @@ const PaymentScreen = () => {
                 Payment
              </Text>
            </View>
+             <PaymentCard />
         </View>
     )
 }
