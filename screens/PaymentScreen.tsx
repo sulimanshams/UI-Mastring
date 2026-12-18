@@ -5,6 +5,7 @@ import { vs, s } from "react-native-size-matters";
 import PaymentCard from '../components/PaymethodCard';
 import PaymentMethodsList from '../components/PaymentMethodList';
 import CardBox from '../components/CardBox';
+import AddButton from '../components/AddButton';
 
 
 const PaymentScreen = () => {
@@ -25,6 +26,7 @@ const PaymentScreen = () => {
            </View>
            <View style={{paddingHorizontal:s(16)}}>
             <CardBox />
+            <AddButton />
            </View>
         </View>
     )

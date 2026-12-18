@@ -207,3 +207,30 @@ export const PaypalIcon = (props : SvgProps) => (
     <Rect opacity={0.5} x={11} y={90} width={38} height={9} fill="#FBFBFC" />
   </Svg>
 );
+
+
+
+export const AddICon = (props :SvgProps) => (
+  <Svg
+    width={17}
+    height={17}
+    viewBox="0 0 17 17"
+    fill="none"
+    {...props}
+  >
+    <Path
+      d="M8.07107 0.999977V15.1421"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      stroke="#FF7622"
+    />
+    <Path
+      d="M1 8.07104H15.1421"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      stroke="#FF7622"
+    />
+  </Svg>
+);
