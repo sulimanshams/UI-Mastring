@@ -1,4 +1,4 @@
-import {StyleSheet, View, Image , Text, TouchableOpacity} from 'react-native';
+import {StyleSheet, Text, TouchableOpacity} from 'react-native';
 import React from 'react';
 import { s , vs} from 'react-native-size-matters';
 import Entypo from '@expo/vector-icons/Entypo';
@@ -14,10 +14,10 @@ const AddButton = () => {
          borderRadius:s(10),
          justifyContent:"center",
          alignItems:"center",
-         flexBasis:"row",
-         marginTop:vs(15)
+         marginTop:vs(15),
+         flexDirection:"row"
        }}>
-        <AddButton />
+          <Entypo name="plus" size={s(16)} color="#FF7622" />
           <Text style={{color:"#FF7622" , fontSize:s(14)}}>Add New</Text>
        </TouchableOpacity>
     )
