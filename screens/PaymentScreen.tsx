@@ -18,7 +18,10 @@ const PaymentScreen = () => {
                 Payment
              </Text>
            </View>
-             <PaymentCard />
+           <View style={styles.PaymentBar}>
+             <PaymentCard isSelected={true} title='cash' />
+             <PaymentCard  isSelected={false} title='Visa'/>
+           </View>
         </View>
     )
 }
@@ -26,5 +29,8 @@ const PaymentScreen = () => {
 export default PaymentScreen;
 
 const styles = StyleSheet.create({
-  
+  PaymentBar:{
+   flexDirection:"row",
+   
+  }
 })
