@@ -2,6 +2,7 @@ import { StyleSheet } from 'react-native';
 import MeditationScreen from './screens/MeditationScreen';
 import PaymentScreen from './screens/PaymentScreen';
 import SplashScreen from './screens/SplashScreen';
+import SignInScreen from './screens/SignInScreen';
 
 export default function App() {
   return (
@@ -9,7 +10,8 @@ export default function App() {
       // <ContactUsScreen />
       // <MeditationScreen />
       // <PaymentScreen />
-      <SplashScreen />
+      // <SplashScreen />
+      <SignInScreen />
   );
 }
 
