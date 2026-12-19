@@ -1,13 +1,15 @@
 import { StyleSheet } from 'react-native';
 import MeditationScreen from './screens/MeditationScreen';
 import PaymentScreen from './screens/PaymentScreen';
+import SplashScreen from './screens/SplashScreen';
 
 export default function App() {
   return (
       // <IntroScreen />
       // <ContactUsScreen />
       // <MeditationScreen />
-      <PaymentScreen />
+      // <PaymentScreen />
+      <SplashScreen />
   );
 }
 
