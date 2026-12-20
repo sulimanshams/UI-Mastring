@@ -8,7 +8,7 @@ const SignInScreen = () => {
     return (
         <View>
            <Text style={styles.title}>Welcome Back!</Text>
-           <View>
+           <View style={{marginTop:s(70)}}>
              <LoginInputs />
            </View>
         </View>
