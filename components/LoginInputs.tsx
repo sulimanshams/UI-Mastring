@@ -4,7 +4,7 @@ import UserAavtar from '../components/UserAavtar';
 import BackButton from '../components/BackButton';
 import { vs  , s} from 'react-native-size-matters';
 import { SendIcon } from '../assets/sendIcon';
-import { FontAwesome } from '@expo/vector-icons';
+import { Feather, FontAwesome } from '@expo/vector-icons';
 
 
 const LoginInputs = () => {
@@ -14,7 +14,7 @@ const LoginInputs = () => {
 
     return (
         <View style={styles.container}>
-            <View style={styles.inputs}>
+            <View style={styles.inputContainer}>
                 <FontAwesome name='user' size={20} color="#626262" style={styles.leftIcon} />
                 <TextInput 
                 style={styles.input}
@@ -25,6 +25,24 @@ const LoginInputs = () => {
                   keyboardType="email-address"
                 />
             </View>
+            <View style={styles.inputContainer}>
+                <FontAwesome name="lock" size={22} color="#626262" style={styles.leftIcon} />
+                <TextInput 
+                 style={styles.input}
+                 placeholder='Password'
+                 placeholderTextColor="#676767"
+                 value={password}
+                 onChangeText={setPassword}
+                 secureTextEntry={!showPassword}
+                />
+                <TouchableOpacity onPress={() => setShowPassword(!showPassword)}>
+                    <Feather name={showPassword ? "eye-off" : "eye"} size={20} color="#626262"/>
+                </TouchableOpacity>
+            </View>
+
+            <TouchableOpacity style={styles.forgetContainer}>
+                <Text>Forget Password?</Text>
+            </TouchableOpacity>
         </View>
     )
 }
@@ -39,7 +57,7 @@ const styles = StyleSheet.create({
             paddingHorizontal:s(20)
         } ,
 
-        inputs:{
+        inputContainer:{
             flexDirection:"row",
             alignItems:"center",
             backgroundColor:"#F3F3F3",
@@ -60,5 +78,9 @@ const styles = StyleSheet.create({
             flex:1,
             fontSize:s(14),
             color:"#000000"
+        },
+        forgetContainer:{
+            alignSelf: 'flex-end',
+           marginTop: s(-10),
         }
 })
