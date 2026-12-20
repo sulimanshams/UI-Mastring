@@ -10,7 +10,7 @@ import React, { useState } from "react";
 import UserAavtar from "../components/UserAavtar";
 import BackButton from "../components/BackButton";
 import { vs, s } from "react-native-size-matters";
-import { SendIcon } from "../assets/sendIcon";
+import { SendIcon, UserIcon } from "../assets/sendIcon";
 import { Feather, FontAwesome } from "@expo/vector-icons";
 
 const LoginInputs = () => {
@@ -21,12 +21,13 @@ const LoginInputs = () => {
   return (
     <View style={styles.container}>
       <View style={styles.inputContainer}>
-        <FontAwesome
+        {/* <FontAwesome
           name="user"
           size={20}
           color="#626262"
           style={styles.leftIcon}
-        />
+        /> */}
+        <UserIcon style={styles.leftIcon} />
         <TextInput
           style={styles.input}
           placeholder="Username or Email"
@@ -88,7 +89,7 @@ const styles = StyleSheet.create({
   },
 
   leftIcon: {
-    marginRight: s(12),
+    marginRight: s(6),
     width: s(20),
     textAlign: "center",
   },
