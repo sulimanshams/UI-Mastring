@@ -10,7 +10,7 @@ import React, { useState } from "react";
 import UserAavtar from "../components/UserAavtar";
 import BackButton from "../components/BackButton";
 import { vs, s } from "react-native-size-matters";
-import { SendIcon, UserIcon } from "../assets/sendIcon";
+import { LockIcon, SendIcon, UserIcon } from "../assets/sendIcon";
 import { Feather, FontAwesome } from "@expo/vector-icons";
 
 const LoginInputs = () => {
@@ -38,12 +38,13 @@ const LoginInputs = () => {
         />
       </View>
       <View style={styles.inputContainer}>
-        <FontAwesome
+        {/* <FontAwesome
           name="lock"
           size={22}
           color="#626262"
           style={styles.leftIcon}
-        />
+        /> */}
+        <LockIcon style={styles.leftIcon} />
         <TextInput
           style={styles.input}
           placeholder="Password"
