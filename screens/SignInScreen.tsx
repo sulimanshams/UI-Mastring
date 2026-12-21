@@ -2,6 +2,7 @@ import { View, Text , StyleSheet , Image} from 'react-native';
 import React from 'react';
 import { vs, s } from "react-native-size-matters";
 import LoginInputs from '../components/LoginInputs';
+import LoginButton from '../components/LoginButton';
 
 
 const SignInScreen = () => {
@@ -11,6 +12,10 @@ const SignInScreen = () => {
            <View style={{marginTop:s(70)}}>
              <LoginInputs />
            </View>
+           
+            <View>
+               <LoginButton />
+            </View>
         </View>
     )
 }
