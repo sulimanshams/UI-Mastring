@@ -3,6 +3,7 @@ import MeditationScreen from './screens/MeditationScreen';
 import PaymentScreen from './screens/PaymentScreen';
 import SplashScreen from './screens/SplashScreen';
 import SignInScreen from './screens/SignInScreen';
+import GetStartedScreen from './screens/GetStartedScreen';
 
 export default function App() {
   return (
@@ -11,7 +12,8 @@ export default function App() {
       // <MeditationScreen />
       // <PaymentScreen />
       // <SplashScreen />
-      <SignInScreen />
+      // <SignInScreen />
+      <GetStartedScreen />
   );
 }
 
