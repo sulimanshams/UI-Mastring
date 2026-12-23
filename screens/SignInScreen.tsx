@@ -15,7 +15,7 @@ const SignInScreen = () => {
            </View>
 
             <View>
-               <LoginButton />
+               <LoginButton name='Login' />
             </View>
 
             <View style={{alignItems:"center" , justifyContent:"center"}}>

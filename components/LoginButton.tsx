@@ -6,13 +6,18 @@ import { vs  , s} from 'react-native-size-matters';
 import { SendIcon } from '../assets/sendIcon';
 
 
-const LoginButton = () => {
+interface ButtonProps{
+    name:string
+}
+
+
+const LoginButton : React.FC<ButtonProps> = ({name}) => {
     return (
         <View style={{justifyContent:"center" , alignItems:"center"}}>
             <TouchableOpacity
              style={styles.button}
             >
-                <Text style={styles.textStyle}>Login</Text>
+                <Text style={styles.textStyle}>{name}</Text>
             </TouchableOpacity>
         </View>
     )
