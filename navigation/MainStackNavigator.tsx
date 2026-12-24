@@ -11,8 +11,8 @@ const Stack = createStackNavigator();
 function MainStack() {
     return(
         <Stack.Navigator>
-            <Stack.Screen name="IntroScreen"component={IntroScreen} />
-            <Stack.Screen name="contactScreen"component={ContactUsScreen} />
+            <Stack.Screen options={{headerShown:false}} name="IntroScreen"component={IntroScreen} />
+            <Stack.Screen options={{headerShown:false}} name="contactScreen"component={ContactUsScreen} />
             <Stack.Screen name="MeditationScreen"component={MeditationScreen} />
 
         </Stack.Navigator>
