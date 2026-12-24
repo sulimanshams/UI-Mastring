@@ -4,16 +4,21 @@ import PaymentScreen from './screens/PaymentScreen';
 import SplashScreen from './screens/SplashScreen';
 import SignInScreen from './screens/SignInScreen';
 import GetStartedScreen from './screens/GetStartedScreen';
+import MainStack from './navigation/MainStackNavigator';
+import { NavigationContainer } from '@react-navigation/native';
 
 export default function App() {
   return (
+    <NavigationContainer>
+      <MainStack />
+    </NavigationContainer>
       // <IntroScreen />
       // <ContactUsScreen />
       // <MeditationScreen />
       // <PaymentScreen />
       // <SplashScreen />
       // <SignInScreen />
-      <GetStartedScreen />
+      // <GetStartedScreen />
   );
 }
 

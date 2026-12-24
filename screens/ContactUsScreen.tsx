@@ -1,4 +1,4 @@
-import { StyleSheet, View, Image, Text } from "react-native";
+import { StyleSheet, View, Image, Text, Button } from "react-native";
 import React from "react";
 import UserAavtar from "../components/UserAavtar";
 import BackButton from "../components/BackButton";
@@ -9,8 +9,11 @@ import SocialSection from "../components/SocailSection";
 import FontAwesome from '@expo/vector-icons/FontAwesome';
 import AntDesign from '@expo/vector-icons/AntDesign';
 import FontAwesome6 from '@expo/vector-icons/FontAwesome6';
+import { useNavigation } from "@react-navigation/native";
 
 const ContactUsScreen = () => {
+const navigation = useNavigation();
+
   return (
     <View style={{ marginTop: 50, padding: vs(20) }}>
       <View style={styles.header}>
@@ -28,6 +31,8 @@ const ContactUsScreen = () => {
         <SocialSection icon={<FontAwesome6 name="snapchat" size={24} color="#178AD9" />} title = "Snap Chat"/>
         <SocialSection icon={<FontAwesome6 name="tiktok" size={24} color="#178AD9" />}  title= "Tik Tok"/>
       </View>
+
+      <Button title="next screen" onPress={() => navigation.navigate("MeditationScreen")}/>
     </View>
   );
 };

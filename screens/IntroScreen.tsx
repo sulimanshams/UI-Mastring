@@ -1,7 +1,9 @@
-import { View, Text , StyleSheet , Image} from 'react-native';
+import { View, Text , StyleSheet , Image , Button} from 'react-native';
 import React from 'react';
+import { useNavigation } from '@react-navigation/native';
 
 const IntroScreen = () => {
+    const navigation = useNavigation();
     return (
         <View style={styles.container}>
             <Image source={require("../assets/Logo.png")} 
@@ -10,6 +12,7 @@ const IntroScreen = () => {
              <Image source={require("../assets/sun.png")}
                style={{position:'absolute', bottom:0, right:0 , width:250, height:250}}
              />
+             <Button title = "Next Page" onPress={() => navigation.navigate("contactScreen")}/>
         </View>
     )
 }
