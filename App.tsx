@@ -6,11 +6,12 @@ import SignInScreen from './screens/SignInScreen';
 import GetStartedScreen from './screens/GetStartedScreen';
 import MainStack from './navigation/MainStackNavigator';
 import { NavigationContainer } from '@react-navigation/native';
+import MyTabs from './navigation/ButtonTabs';
 
 export default function App() {
   return (
     <NavigationContainer>
-      <MainStack />
+     <MyTabs />
     </NavigationContainer>
       // <IntroScreen />
       // <ContactUsScreen />
